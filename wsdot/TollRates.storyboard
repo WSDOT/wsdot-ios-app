@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="7nX-QB-1g8">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="7nX-QB-1g8">
     <device id="retina6_1" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -83,6 +83,7 @@
                         <segue destination="iiL-IM-c5I" kind="show" identifier="SR167" id="Cwi-Nf-1qL"/>
                         <segue destination="5vQ-oe-eKM" kind="show" identifier="I405" id="tYd-BW-pYv"/>
                         <segue destination="SVl-pv-aoY" kind="show" identifier="SR509" id="9fi-tK-7Iv"/>
+                        <segue destination="efc-dc-xcT" kind="show" identifier="SR167.1" id="SCH-WJ-Mdd"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="afU-Yz-1Ao" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -237,7 +238,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="MXI-oD-QiK" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="619" y="-148"/>
+            <point key="canvasLocation" x="619" y="-390"/>
         </scene>
         <!--Toll Table View Controller-->
         <scene sceneID="yCU-LM-uiI">
@@ -368,7 +369,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="4V6-Bg-nFp" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="619" y="1941"/>
+            <point key="canvasLocation" x="580" y="2363"/>
         </scene>
         <!--Toll Table View Controller-->
         <scene sceneID="irV-lg-LYe">
@@ -514,7 +515,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Bq7-p6-Rkj" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="618.84057971014499" y="-821.65178571428567"/>
+            <point key="canvasLocation" x="619" y="-1088"/>
         </scene>
         <!--Dynamic Toll Rates View Controller-->
         <scene sceneID="oLf-df-8ah">
@@ -594,6 +595,7 @@
                                         <fragment content="Learn how SR 167 tolls work">
                                             <attributes>
                                                 <font key="NSFont" metaFont="system" size="15"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
                                                 <integer key="NSUnderline" value="1"/>
                                             </attributes>
                                         </fragment>
@@ -654,7 +656,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="jwB-OF-E99" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="618.84057971014499" y="533.70535714285711"/>
+            <point key="canvasLocation" x="619" y="286"/>
         </scene>
         <!--Dynamic Toll Rates View Controller-->
         <scene sceneID="O0p-iq-jhF">
@@ -795,7 +797,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="bAw-P8-NNA" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="618.84057971014499" y="2635.7142857142858"/>
+            <point key="canvasLocation" x="581" y="3077"/>
         </scene>
         <!--Toll Trip Details View Controller-->
         <scene sceneID="Y0q-Ru-g2V">
@@ -1008,7 +1010,139 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="juV-9h-gs7" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="619" y="1216"/>
+            <point key="canvasLocation" x="580" y="1662"/>
+        </scene>
+        <!--Toll Table View Controller-->
+        <scene sceneID="cC8-i1-w3V">
+            <objects>
+                <viewController storyboardIdentifier="SR167.1" id="efc-dc-xcT" customClass="TollTableViewController" customModule="WSDOT" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="P8c-Su-L6x"/>
+                        <viewControllerLayoutGuide type="bottom" id="JID-dU-mnu"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="PKB-dV-aFw">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="746"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="f0E-zW-czT">
+                                <rect key="frame" x="16" y="357" width="382" height="32"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <segments>
+                                    <segment title="Northbound"/>
+                                    <segment title="Southbound"/>
+                                </segments>
+                                <connections>
+                                    <action selector="indexChanged:" destination="iiL-IM-c5I" eventType="valueChanged" id="bBQ-h8-ijx"/>
+                                </connections>
+                            </segmentedControl>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="F0u-VN-TeH">
+                                <rect key="frame" x="0.0" y="35" width="414" height="711"/>
+                                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="threeColCell" id="mFj-y9-qWF" customClass="ThreeColTableCell" customModule="WSDOT">
+                                        <rect key="frame" x="0.0" y="50" width="414" height="51.5"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="mFj-y9-qWF" id="n7X-lL-KXZ">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="51.5"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HXX-ZH-Ahs">
+                                                    <rect key="frame" x="14.5" y="15" width="130" height="21.5"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QMU-5o-gmM">
+                                                    <rect key="frame" x="144.5" y="15" width="130" height="21.5"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jhO-Yv-2Gc">
+                                                    <rect key="frame" x="274.5" y="15" width="130" height="21.5"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="QMU-5o-gmM" firstAttribute="leading" secondItem="HXX-ZH-Ahs" secondAttribute="trailing" id="A7l-lK-bJa"/>
+                                                <constraint firstItem="jhO-Yv-2Gc" firstAttribute="leading" secondItem="QMU-5o-gmM" secondAttribute="trailing" id="AUg-9P-16G"/>
+                                                <constraint firstItem="QMU-5o-gmM" firstAttribute="top" secondItem="HXX-ZH-Ahs" secondAttribute="top" id="FNo-3u-kC8"/>
+                                                <constraint firstItem="HXX-ZH-Ahs" firstAttribute="leading" secondItem="n7X-lL-KXZ" secondAttribute="leadingMargin" constant="-5.5" id="H4J-1J-uXD"/>
+                                                <constraint firstItem="jhO-Yv-2Gc" firstAttribute="top" secondItem="HXX-ZH-Ahs" secondAttribute="top" id="Qye-y2-xac"/>
+                                                <constraint firstItem="QMU-5o-gmM" firstAttribute="width" secondItem="HXX-ZH-Ahs" secondAttribute="width" id="YsU-n3-dKR"/>
+                                                <constraint firstItem="jhO-Yv-2Gc" firstAttribute="width" secondItem="HXX-ZH-Ahs" secondAttribute="width" id="cuc-fa-yjN"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="HXX-ZH-Ahs" secondAttribute="bottom" id="hQA-p3-yMk"/>
+                                                <constraint firstItem="HXX-ZH-Ahs" firstAttribute="top" secondItem="n7X-lL-KXZ" secondAttribute="topMargin" id="hbr-6y-N2l"/>
+                                                <constraint firstItem="HXX-ZH-Ahs" firstAttribute="width" secondItem="n7X-lL-KXZ" secondAttribute="width" multiplier="1:3" constant="-8" id="lnG-9Y-h5p"/>
+                                                <constraint firstItem="jhO-Yv-2Gc" firstAttribute="bottom" secondItem="HXX-ZH-Ahs" secondAttribute="bottom" id="uX3-Z7-sqp"/>
+                                                <constraint firstItem="QMU-5o-gmM" firstAttribute="bottom" secondItem="HXX-ZH-Ahs" secondAttribute="bottom" id="uhq-6f-DWv"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <connections>
+                                            <outlet property="colOneLabel" destination="HXX-ZH-Ahs" id="o1H-Tk-jlj"/>
+                                            <outlet property="colThreeLabel" destination="jhO-Yv-2Gc" id="ZnZ-eg-Qhl"/>
+                                            <outlet property="colTwoLabel" destination="QMU-5o-gmM" id="rkm-tM-0Rl"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="efc-dc-xcT" id="0QJ-NC-3G8"/>
+                                    <outlet property="delegate" destination="efc-dc-xcT" id="oBe-wP-Aiw"/>
+                                </connections>
+                            </tableView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3V0-8b-1GO">
+                                <rect key="frame" x="20" y="0.0" width="374" height="30"/>
+                                <state key="normal">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="Learn how SR 167 tolls work">
+                                            <attributes>
+                                                <font key="NSFont" size="15" name="HelveticaNeue"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                <integer key="NSUnderline" value="1"/>
+                                                <color key="NSUnderlineColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </state>
+                                <connections>
+                                    <action selector="infoLinkAction:" destination="efc-dc-xcT" eventType="touchUpInside" id="YvV-nD-zIP"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O4S-5f-kv9">
+                                <rect key="frame" x="0.0" y="5" width="414" height="0.0"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="F0u-VN-TeH" firstAttribute="leading" secondItem="PKB-dV-aFw" secondAttribute="leading" id="0JI-SG-J0V"/>
+                            <constraint firstAttribute="bottom" secondItem="F0u-VN-TeH" secondAttribute="bottom" id="4ac-bZ-yoj"/>
+                            <constraint firstAttribute="trailing" secondItem="O4S-5f-kv9" secondAttribute="trailing" id="5L1-bY-rEp"/>
+                            <constraint firstAttribute="trailing" secondItem="F0u-VN-TeH" secondAttribute="trailing" id="5s3-8a-Dm7"/>
+                            <constraint firstItem="F0u-VN-TeH" firstAttribute="top" secondItem="O4S-5f-kv9" secondAttribute="bottom" constant="30" id="7cM-Uw-vlM"/>
+                            <constraint firstItem="O4S-5f-kv9" firstAttribute="top" secondItem="PKB-dV-aFw" secondAttribute="top" constant="5" id="GFO-me-2Jf"/>
+                            <constraint firstItem="3V0-8b-1GO" firstAttribute="top" secondItem="O4S-5f-kv9" secondAttribute="top" constant="-5" id="dD8-8d-tBc"/>
+                            <constraint firstItem="O4S-5f-kv9" firstAttribute="leading" secondItem="PKB-dV-aFw" secondAttribute="leading" id="ezO-5W-hAx"/>
+                            <constraint firstItem="3V0-8b-1GO" firstAttribute="leading" secondItem="PKB-dV-aFw" secondAttribute="leadingMargin" id="gbC-ri-dFF"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="3V0-8b-1GO" secondAttribute="trailing" id="ofi-Ec-aWn"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="tvp-ua-h6z"/>
+                    <connections>
+                        <outlet property="directionSegmentControl" destination="f0E-zW-czT" id="iDt-CP-yX4"/>
+                        <outlet property="infoLinkButton" destination="3V0-8b-1GO" id="3Ze-92-mTr"/>
+                        <outlet property="messageLabel" destination="O4S-5f-kv9" id="nRh-d1-VuJ"/>
+                        <outlet property="tableView" destination="F0u-VN-TeH" id="bNE-SQ-xy1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9NE-9U-Qbh" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="619" y="966"/>
         </scene>
     </scenes>
     <inferredMetricsTieBreakers>
