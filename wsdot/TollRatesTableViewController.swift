@@ -34,8 +34,8 @@ class TollRatesTableViewController: RefreshViewController, UITableViewDataSource
         super.viewDidLoad()
         title = "Toll Rates"
         
-        menu_options = ["SR 16 Tacoma Narrows Bridge","SR 99 Tunnel","SR 167 Express Toll Lanes","SR 509 Expressway", "SR 520 Bridge","I-405 Express Toll Lanes"]
-        menu_icon_names = ["icTabSR16","icTabSR99","icTabSR167","icTabSR509","icTabSR520","icTabI405"]
+        menu_options = ["SR 16 Tacoma Narrows Bridge","SR 99 Tunnel","SR 167 Express Toll Lanes","SR 167 Expressway - between I-5 and SR 509", "SR 509 Expressway", "SR 520 Bridge","I-405 Express Toll Lanes"]
+        menu_icon_names = ["icTabSR16","icTabSR99","icTabSR167","icTabSR167", "icTabSR509","icTabSR520","icTabI405"]
 
         view.addSubview(tableView)
         NSLayoutConstraint.activate([
@@ -84,6 +84,8 @@ class TollRatesTableViewController: RefreshViewController, UITableViewDataSource
             tollRateView(route: 99)
         case "SR 167 Express Toll Lanes":
             tollRateView(route: 167)
+        case "SR 167 Expressway - between I-5 and SR 509":
+            tollRateView(route: 167.1)
         case "SR 509 Expressway":
             tollRateView(route: 509)
         case "SR 520 Bridge":
@@ -95,7 +97,7 @@ class TollRatesTableViewController: RefreshViewController, UITableViewDataSource
         }
     }
     
-    func tollRateView(route: Int){
+    func tollRateView(route: Double){
 
         let tollViewStoryboard: UIStoryboard = UIStoryboard(name: "TollRates", bundle: nil)
         let tollsNav = tollViewStoryboard.instantiateViewController(withIdentifier: "TollsNav") as! UINavigationController
@@ -143,6 +145,21 @@ class TollRatesTableViewController: RefreshViewController, UITableViewDataSource
 
             } else {
                 tollsNav.setViewControllers([dynamicTollRatesViewController], animated: false)
+
+            }
+        }
+        
+        // SR 167 Expressway - between I-5 and SR 509
+        else if (route == 167.1) {
+            let tollRatesTableView = tollViewStoryboard.instantiateViewController(withIdentifier: "TollRatesTableViewController") as! TollRatesTableViewController
+            let tollViewTableView = tollViewStoryboard.instantiateViewController(withIdentifier: "SR167.1") as! TollTableViewController
+            tollViewTableView.tollId = 6
+            tollViewTableView.title = "SR 167 Expressway"
+            if UIDevice.current.userInterfaceIdiom == .pad {
+                tollsNav.setViewControllers([tollRatesTableView, tollViewTableView], animated: false)
+
+            } else {
+                tollsNav.setViewControllers([tollViewTableView], animated: false)
 
             }
         }

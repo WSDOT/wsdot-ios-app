@@ -268,6 +268,23 @@ class TollTableViewController: RefreshViewController, UITableViewDelegate, UITab
            }
            self.present(svc, animated: true, completion: nil)
        }
+        
+        else if tollId == 6 {
+           MyAnalytics.event(category: "Tolling", action: "open_link", label: "tolling_167")
+           
+           let config = SFSafariViewController.Configuration()
+           config.entersReaderIfAvailable = false
+           let svc = SFSafariViewController(url: URL(string: "https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/sr-167-express-toll-lanes")!, configuration: config)
+           
+           if #available(iOS 10.0, *) {
+               svc.preferredControlTintColor = ThemeManager.currentTheme().secondaryColor
+               svc.preferredBarTintColor = ThemeManager.currentTheme().mainColor
+           } else {
+               svc.view.tintColor = ThemeManager.currentTheme().mainColor
+           }
+           self.present(svc, animated: true, completion: nil)
+       }
+        
     }
 
     // MARK: Table View Data Source Methods
